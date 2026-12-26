@@ -17,7 +17,7 @@ An interactive web application that transforms any uploaded image into an 8-puzz
 ## Technologies Used
 
 - **Frontend**:
-  - Angular 19+
+  - Angular 22
   - TypeScript
   - TailwindCSS for styling
   - Reactive form handling
@@ -41,7 +41,7 @@ An interactive web application that transforms any uploaded image into an 8-puzz
 
 ### Prerequisites
 
-- Node.js (v18 or higher)
+- Node.js (v24.15 or higher, or v22.22.3+)
 - npm or pnpm package manager (pnpm preferred)
 
 ### Installation
